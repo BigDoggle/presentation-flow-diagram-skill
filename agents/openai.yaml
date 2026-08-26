@@ -1,0 +1,5 @@
+interface:
+  display_name: "汇报型流程图设计"
+  short_description: "将复杂系统转化为关系驱动、可讲解、可自由构图的流程图"
+  brand_color: "#3474DE"
+  default_prompt: "使用 $presentation-flow-diagram 先提炼事实、关系与讲解路线，再根据场景选择合适媒介和自由构图。"
